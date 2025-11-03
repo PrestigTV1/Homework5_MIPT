@@ -1,0 +1,25 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                USD_RUB   R-squared:                       0.097
+Model:                            OLS   Adj. R-squared:                  0.097
+Method:                 Least Squares   F-statistic:                     270.1
+Date:                Mon, 03 Nov 2025   Prob (F-statistic):           1.01e-57
+Time:                        20:11:35   Log-Likelihood:                -9826.2
+No. Observations:                2511   AIC:                         1.966e+04
+Df Residuals:                    2509   BIC:                         1.967e+04
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+const         58.0402      0.933     62.191      0.000      56.210      59.870
+BRENT          0.2193      0.013     16.434      0.000       0.193       0.245
+==============================================================================
+Omnibus:                       84.600   Durbin-Watson:                   0.103
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):              115.628
+Skew:                           0.353   Prob(JB):                     7.79e-26
+Kurtosis:                       3.780   Cond. No.                         270.
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
